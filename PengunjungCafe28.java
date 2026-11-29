@@ -2,8 +2,8 @@ public class PengunjungCafe28 {
 
     static void daftarPengunjung(String... namaPengunjung) {
         System.out.println("Daftar Nama Pengunjung:");
-        for (int i = 0; i < namaPengunjung.length; i++) {
-            System.out.println("- " + namaPengunjung[i]);
+        for (String nama : namaPengunjung) {
+            System.out.println("- " + nama);
         }
     }
 
@@ -11,5 +11,10 @@ public class PengunjungCafe28 {
         daftarPengunjung("Ali", "Budi", "Citra");
         daftarPengunjung("Andi");
         daftarPengunjung("Doni", "Eti", "Fahmi", "Galih");
+
+        daftarPengunjung(args);
+
+        String[] tamu = { "Ali", "Budi", "Citra" };
+        daftarPengunjung(tamu);
     }
 }
