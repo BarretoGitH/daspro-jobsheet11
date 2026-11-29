@@ -1,8 +1,22 @@
+import java.util.Scanner;
+
 public class Kafe28 {
 
     public static void main(String[] args) {
-        Menu("Andi", true, 5);
-        Menu("Budi", false, 14);
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Masukkan nama pelanggan: ");
+        String namaPelanggan = sc.nextLine();
+
+        System.out.print("Apakah member? (y/n): ");
+        String statusInput = sc.next();
+        boolean isMember = statusInput.equalsIgnoreCase("y");
+
+        System.out.print("Masukkan jam kunjung (0-23): ");
+        int jamKunjung = sc.nextInt();
+
+        Menu(namaPelanggan, isMember, jamKunjung);
+        sc.close();
     }
 
     public static void Menu(String namaPelanggan, boolean isMember, int jamKunjung) {
