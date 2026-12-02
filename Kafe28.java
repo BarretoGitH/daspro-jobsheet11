@@ -52,7 +52,7 @@ public class Kafe28 {
 
         Menu(namaPelanggan, isMember);
 
-        System.out.print("\nMasukkan nomor menu yang ingin Anda pesan: ");
+        System.out.print("Masukkan nomor menu yang ingin Anda pesan: ");
         int pilihanMenu = sc.nextInt();
 
         System.out.print("Masukkan jumlah item yang ingin dipesan: ");
